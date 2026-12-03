@@ -1,0 +1,59 @@
+# Builds jaitool.com and publishes it to GitHub Pages: home/ as the main page, docs/ under /documentation/.
+# Push to main, plus a manual run. The docs take the app's icons and logo from DotaPie/jaitool's main, its latest release.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One publish at a time. A running publish is never cut off halfway; the newer run waits for it.
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/checkout@v7
+        with:
+          repository: DotaPie/jaitool
+          ref: main
+          path: jaitool
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - run: pip install -r docs/requirements.txt
+
+      - run: sh docs/build.sh build --clean
+        env:
+          JAITOOL_DIR: ${{ github.workspace }}/jaitool
+
+      - run: |
+          cp -r home _site
+          cp -r docs/site _site/documentation
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,14 @@
+# Zensical's output and cache, and the app's icons and logo that docs/build.sh copies in
+/docs/site/
+/docs/.cache/
+/docs/generated/
+
+# The site as the Pages workflow assembles it
+/_site/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/settings.local.json

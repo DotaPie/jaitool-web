@@ -1,0 +1,61 @@
+# jaitool.com/documentation. Run Zensical through build.sh, which copies the app's icons into generated/ first.
+[project]
+site_name = "JAI Tool"
+site_description = "Documentation for JAI Tool, a simple, self-hosted inventory app for small teams."
+site_url = "https://jaitool.com/documentation/"
+repo_url = "https://github.com/DotaPie/jaitool"
+repo_name = "DotaPie/jaitool"
+docs_dir = "pages"
+site_dir = "site"
+extra_css = ["assets/theme.css"]
+copyright = '<a href="/documentation/third-party-notices/">Third-party notices</a>'
+nav = [
+  { "Home" = "index.md" },
+]
+not_in_nav = "/third-party-notices.md"
+
+[project.theme]
+custom_dir = "generated"
+language = "en"
+favicon = "assets/favicon.svg"
+# System fonts: the default loads Inter from Google, and the site makes no third-party requests.
+font = false
+features = [
+  "content.code.copy",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.tabs",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[project.theme.icon]
+logo = "brand/logo"
+repo = "app/octicons/github"
+
+# Dark only, in Zensical's own colours.
+[[project.theme.palette]]
+scheme = "slate"
+
+[project.markdown_extensions]
+admonition = {}
+attr_list = {}
+def_list = {}
+md_in_html = {}
+tables = {}
+toc.permalink = true
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.emoji.options.custom_icons = ["generated/.icons"]
+pymdownx.highlight = {}
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.snippets.base_path = ["generated/.snippets"]
+pymdownx.snippets.check_paths = true
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
