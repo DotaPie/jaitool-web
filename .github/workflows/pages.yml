@@ -37,9 +37,11 @@ jobs:
         env:
           JAITOOL_DIR: ${{ github.workspace }}/jaitool
 
+      # GitHub Pages shows only the root's 404.html, for every missing address on the site.
       - run: |
           cp -r home _site
           cp -r docs/site _site/documentation
+          cp docs/site/404.html _site/404.html
 
       - uses: actions/upload-pages-artifact@v5
         with:

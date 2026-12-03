@@ -14,6 +14,6 @@ version=$(sed -n 's/^zensical==//p' docs/requirements.txt)
 docker run --rm -it -p 8001:8000 -v "$(dirname "$PWD")":/work -w "/work/$web" --user "$(id -u):$(id -g)" \
   --entrypoint sh "zensical/zensical:$version" -c '
     sh docs/build.sh build --clean
-    rm -rf _site && cp -r home _site && cp -r docs/site _site/documentation
+    rm -rf _site && cp -r home _site && cp -r docs/site _site/documentation && cp docs/site/404.html _site/404.html
     echo "Serving http://localhost:8001"
     python -m http.server 8000 -d _site'
