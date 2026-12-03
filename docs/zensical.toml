@@ -8,11 +8,10 @@ repo_name = "DotaPie/jaitool"
 docs_dir = "pages"
 site_dir = "site"
 extra_css = ["assets/theme.css"]
-copyright = '<a href="/documentation/third-party-notices/">Third-party notices</a>'
+copyright = '<a href="https://github.com/DotaPie/jaitool/blob/main/THIRD-PARTY-NOTICES.md">Third-party notices</a>'
 nav = [
   { "Home" = "index.md" },
 ]
-not_in_nav = "/third-party-notices.md"
 
 [project.theme]
 custom_dir = "generated"
@@ -55,7 +54,5 @@ pymdownx.emoji.options.custom_icons = ["generated/.icons"]
 pymdownx.highlight = {}
 pymdownx.inlinehilite = {}
 pymdownx.keys = {}
-pymdownx.snippets.base_path = ["generated/.snippets"]
-pymdownx.snippets.check_paths = true
 pymdownx.superfences = {}
 pymdownx.tabbed.alternate_style = true
