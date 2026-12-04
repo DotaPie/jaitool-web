@@ -3,3 +3,7 @@
     visibility: hidden;
   }
 }
+
+svg[fill="none"][stroke="currentColor"] {
+  fill: none !important;
+}
