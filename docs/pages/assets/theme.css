@@ -4,6 +4,12 @@
   }
 }
 
+.md-typeset a:has(> img:only-child) {
+  display: block;
+  width: fit-content;
+  margin-inline: auto;
+}
+
 svg[fill="none"][stroke="currentColor"] {
   fill: none !important;
 }
