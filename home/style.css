@@ -284,6 +284,16 @@ main {
   margin-top: 0.35rem;
 }
 
+.notes a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.notes a:hover {
+  color: var(--text);
+}
+
 .button {
   display: flex;
   align-items: center;
