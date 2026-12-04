@@ -56,4 +56,4 @@ Its logins are on [jaitool.com/demo](https://jaitool.com/demo/).
 
 These docs describe the latest release.
 They use the app's own words and icons, so what you read is what you see on screen.
-Pages that only admins can open say so at the top.
+Some screens are for admins only, such as User management and System settings: their pages start with an **Admin only** note.
