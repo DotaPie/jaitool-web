@@ -1,5 +1,5 @@
 # Builds jaitool.com and publishes it to GitHub Pages: home/ as the main page, docs/ under /documentation/.
-# Push to main, plus a manual run. The docs take the app's icons and logo from DotaPie/jaitool's main, its latest release.
+# Push to main, plus a manual run. The logo, the favicon and the docs' icons come from DotaPie/jaitool's main, its latest release.
 name: Pages
 
 on:
@@ -40,6 +40,8 @@ jobs:
       # GitHub Pages shows only the root's 404.html, for every missing address on the site.
       - run: |
           cp -r home _site
+          cp jaitool/logo/jai-tool-logo-on-dark.svg _site/logo.svg
+          cp jaitool/logo/jai-tool-icon.svg _site/favicon.svg
           cp -r docs/site _site/documentation
           cp docs/site/404.html _site/404.html
 
