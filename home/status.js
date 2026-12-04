@@ -1,17 +1,18 @@
-// Shows on the Demo tile whether demo.jaitool.com answers: on load, then at most every 30 s while the page is visible.
+// Shows wherever the page marks it whether demo.jaitool.com answers: on load, then at most every 30 s while visible.
 // Cloudflare adds the header that lets this page read /health/, and rate-limits it to 4 requests per 10 s per address.
 (function () {
-  const status = document.querySelector("[data-demo-status]");
-  if (!status) return;
-  const text = status.querySelector(".status-text");
+  const statuses = document.querySelectorAll("[data-demo-status]");
+  if (!statuses.length) return;
   const HEALTH = "https://demo.jaitool.com/health/";
   const EVERY = 30000;
   const TIMEOUT = 8000;
   let last = 0;
 
   function show(up) {
-    status.dataset.state = up ? "up" : "down";
-    text.textContent = up ? "Running" : "Down";
+    for (const status of statuses) {
+      status.dataset.state = up ? "up" : "down";
+      status.querySelector(".status-text").textContent = up ? "Running" : "Down";
+    }
   }
 
   async function check() {
@@ -34,7 +35,7 @@
     check();
   }
 
-  status.hidden = false;
+  for (const status of statuses) status.hidden = false;
   due();
   setInterval(due, 5000);
   document.addEventListener("visibilitychange", due);
