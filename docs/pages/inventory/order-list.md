@@ -77,7 +77,7 @@ The rows are sorted by **Supplier** at first, so one supplier's rows are togethe
 | **Lead time (d)** | The preferred supplier's lead time in days. |
 | **Source** | **Min. stock**, **Assemblies**, or both. When both are shown, each is followed by its share of **To order** in brackets, such as "Min. stock (2) & Assemblies (2)". |
 
-The price columns show the currency set in [System settings](../system-settings/index.md).
+The price columns show the currency set in [System settings](../system-settings.md).
 
 ## Choosing the supplier { #supplier }
 

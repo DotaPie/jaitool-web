@@ -1,5 +1,6 @@
 ---
 icon: app/lucide/restore
+status: admin
 ---
 
 # Restore deleted
@@ -67,7 +68,7 @@ With it on, restoring the assembly also puts back:
 
 With it off, only the assembly comes back, empty.
 
-A restored item or assembly whose location was removed for good, or is itself still deleted, moves to the **Warehouse location for new items** set in [System settings](../system-settings/index.md#general).
+A restored item or assembly whose location was removed for good, or is itself still deleted, moves to the **Warehouse location for new items** set in [System settings](../system-settings.md#general).
 
 ## What blocks a restore { #blocked }
 
@@ -91,7 +92,7 @@ A record belongs to:
 ## Automatic cleanup { #cleanup }
 
 Deleted records don't stay here forever.
-When **Enable automatic cleanup** is on in [System settings > Automatic cleanup](../system-settings/index.md#cleanup), each cleanup run removes for good every record deleted longer ago than **Delete after**, together with its gallery pictures and files.
+When **Enable automatic cleanup** is on in [System settings > Automatic cleanup](../system-settings.md#cleanup), each cleanup run removes for good every record deleted longer ago than **Delete after**, together with its gallery pictures and files.
 A deleted record that a live record still points to is kept until nothing does.
 
 !!! warning

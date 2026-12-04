@@ -1,5 +1,6 @@
 ---
 icon: app/lucide/qr
+status: admin
 ---
 
 # Label design

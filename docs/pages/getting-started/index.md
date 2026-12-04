@@ -129,7 +129,7 @@ On a fresh install, set things up in this order, so each form finds what it need
    [Install with Docker](install.md), then the [First-run setup](../setup.md) creates the first admin, sets dates, currency and VAT, and names your first warehouse.
 2. **Review System settings.**
    The wizard does not ask about the **Attention & Ongoing** and **Assemblies** tabs, which start with their defaults.
-   See [System settings](../system-settings/index.md).
+   See [System settings](../system-settings.md).
 3. **Add locations.**
    Every item needs a place, and lot items need a warehouse location.
    Add your other warehouses, and the places stock goes to.
@@ -159,11 +159,11 @@ On a fresh install, set things up in this order, so each form finds what it need
 
 ### Recommended setup { #recommended }
 
-- Keep **Enable automatic backups** on, with a daily **Schedule**, on the **Backups** tab of [System settings](../system-settings/index.md).
+- Keep **Enable automatic backups** on, with a daily **Schedule**, on the **Backups** tab of [System settings](../system-settings.md).
 - Keep a copy of `BACKUP_KEY` off the server; see [Install with Docker](install.md#env-secrets).
 - Now and then, **Download** a backup in [Backup & Restore](../system-settings/backups.md) and keep it off the server.
-- Turn on **Enable email** on the **Email** tab of [System settings](../system-settings/index.md), for **Forgot password?**, password links and the summary email.
+- Turn on **Enable email** on the **Email** tab of [System settings](../system-settings.md), for **Forgot password?**, password links and the summary email.
 - Have each user turn on **Enable email summary** in their [User settings](../profile.md).
-- Set **Two-factor authentication** to **Optional** or **Required** on the **Security** tab of [System settings](../system-settings/index.md); with **Optional**, each user clicks **Add 2FA** in their [User settings](../profile.md).
+- Set **Two-factor authentication** to **Optional** or **Required** on the **Security** tab of [System settings](../system-settings.md); with **Optional**, each user clicks **Add 2FA** in their [User settings](../profile.md).
 - Use HTTPS, so phones can scan labels with the camera; see [HTTPS](install.md#https).
 - Before you add records, click **Edit default thumbnail** on the Categories, Partners, Locations, Customers, Invoices, Maintenance and User management lists: new records created without a picture get that one; see [Records](../basics/records.md).

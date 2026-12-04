@@ -1,5 +1,6 @@
 ---
 icon: app/lucide/archive
+status: admin
 ---
 
 # Backup & Restore
@@ -165,12 +166,12 @@ If several old keys were used over time, repeat with each of them.
 
 ## Automatic backups { #automatic }
 
-Automatic backups run on the schedule set in [System settings > Backups](index.md#backups), which also sets how many of them are kept.
+Automatic backups run on the schedule set in [System settings > Backups](../system-settings.md#backups), which also sets how many of them are kept.
 Only **Automatic** backups are deleted when there are too many; **Manual**, **Uploaded**, **Restore point** and **Before DB migration** backups stay until you delete them.
 
 The Overview warns admins with a **Backups** event when no backup exists, when an automatic backup is more than an hour overdue, or when automatic backups are off and the newest backup is over 7 days old.
 A **Scheduler** event means the app's scheduler stopped, so no automatic backups run until the app is restarted.
-See [Attention & Ongoing](index.md#attention-ongoing).
+See [Attention & Ongoing](../system-settings.md#attention-ongoing).
 
 ## Backup before every upgrade { #upgrade }
 
@@ -185,12 +186,12 @@ To move JAI Tool to a new server, [download](#download) a backup, [upload](#uplo
 If the new installation has a different backup key, type the old one when uploading.
 
 The mail server password and everyone's two-factor authenticators are stored encrypted with the installation's `SECRET_KEY`.
-If the new installation has a different `SECRET_KEY`, they read as empty after the restore: type the mail password again in [System settings > Email](index.md#email), and people with two-factor set it up again.
+If the new installation has a different `SECRET_KEY`, they read as empty after the restore: type the mail password again in [System settings > Email](../system-settings.md#email), and people with two-factor set it up again.
 
 ## Tips { #tips }
 
-- Keep automatic backups on, running every day, in [System settings > Backups](index.md#backups).
+- Keep automatic backups on, running every day, in [System settings > Backups](../system-settings.md#backups).
 - Keep a copy of the backup key off the server, such as in a password manager: without it, no backup can be opened.
 - Keep backups away from the server too: use a bucket or container elsewhere, or download one now and then.
 - Click **Create backup** before a big import or bulk edit, so you can go back.
-- Keep enough automatic backups to cover the **Delete after** time of [automatic cleanup](index.md#cleanup), so a record cleanup removed is still in some backup.
+- Keep enough automatic backups to cover the **Delete after** time of [automatic cleanup](../system-settings.md#cleanup), so a record cleanup removed is still in some backup.

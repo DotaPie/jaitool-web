@@ -33,7 +33,7 @@ Assemblies and individual items can be assigned to either kind.
 
 ### The default location { #default }
 
-One warehouse location is the default, set by an admin in **Warehouse location for new items** in [System settings](../system-settings/index.md#general).
+One warehouse location is the default, set by an admin in **Warehouse location for new items** in [System settings](../system-settings.md#general).
 The app uses it:
 
 - as the preselected location when you create an item or an assembly,
@@ -131,7 +131,7 @@ The **History** tab also lists every item and assembly assigned to the location 
 ## Stock & Map { #map }
 
 The **Stock & Map** tab shows where the location is and everything at it.
-While **Enable location maps** is off in [System settings](../system-settings/index.md#general), the tab is called **Stock** and shows only the table.
+While **Enable location maps** is off in [System settings](../system-settings.md#general), the tab is called **Stock** and shows only the table.
 
 [![A location's Stock & Map tab, with the map above and the stock table below](../assets/screenshots/location-map.png)](../assets/screenshots/location-map.png)
 

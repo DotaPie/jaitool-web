@@ -51,12 +51,16 @@ nav = [
     { "User management" = "inventory/users.md" },
     { "Restore deleted" = "inventory/trash.md" },
     { "Label design" = "label-design.md" },
-    { "System settings" = "system-settings/index.md" },
+    { "System settings" = "system-settings.md" },
     { "Backup & Restore" = "system-settings/backups.md" },
     { "User settings" = "profile.md" },
     { "Phone app" = "phone.md" },
   ] },
 ]
+
+# A page's "status: admin" puts a lock beside it in the menu (drawn in assets/theme.css), with this as its tooltip.
+[project.extra.status]
+admin = "Admin only"
 
 [project.theme]
 custom_dir = "generated"

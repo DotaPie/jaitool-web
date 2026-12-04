@@ -1,5 +1,6 @@
 ---
 icon: app/lucide/users
+status: admin
 ---
 
 # User management
@@ -44,8 +45,8 @@ The status filter bar counts **Users** (all accounts), **Active**, **Locked out*
 | **Edited on** | When the account was last changed. |
 | **Status** | **Active**, or **Disabled** for an account that can't sign in. |
 | **Locked out** | **No**, or the minutes left of a sign-in lockout, such as "12 min". See [Unlock account](#unlock). |
-| **Forgot password** | **Allowed**, or **Not allowed** while the account has had 3 **Forgot password** emails within the last hour; further requests send nothing until the oldest is an hour old. Shown only while email is on in [System settings](../system-settings/index.md#email). |
-| **2FA** | **On** for an account with two-factor authentication set up, else **Off**. Shown only while two-factor authentication is not **Off** in [System settings](../system-settings/index.md#security). |
+| **Forgot password** | **Allowed**, or **Not allowed** while the account has had 3 **Forgot password** emails within the last hour; further requests send nothing until the oldest is an hour old. Shown only while email is on in [System settings](../system-settings.md#email). |
+| **2FA** | **On** for an account with two-factor authentication set up, else **Off**. Shown only while two-factor authentication is not **Off** in [System settings](../system-settings.md#security). |
 
 Any custom fields you add to accounts can be shown as columns too.
 
@@ -85,7 +86,7 @@ The toolbar also has **Import** (see [Import](#import)), **Edit custom fields** 
 
 A new account has no password, so it can't sign in until its owner sets one through a set password link.
 
-- **Email on** (see [System settings](../system-settings/index.md#email)): JAI Tool emails the link to the new address straight away, with the subject "Your JAI Tool account", in the account's language.
+- **Email on** (see [System settings](../system-settings.md#email)): JAI Tool emails the link to the new address straight away, with the subject "Your JAI Tool account", in the account's language.
   If sending fails, a red toast says "Email not sent" with the reason; the account is still created.
 - **Email off**, or the email went astray: open the account's [Actions](#actions) tab, click **Create link** and pass the link on yourself.
 
@@ -185,7 +186,7 @@ Setting a new password through a set password link also unlocks the account.
 
 ### Remove two-factor authentication { #two-factor-remove }
 
-This row appears while two-factor authentication is **Optional** or **Required** in [System settings](../system-settings/index.md#security).
+This row appears while two-factor authentication is **Optional** or **Required** in [System settings](../system-settings.md#security).
 **Remove 2FA** is active only for an account that has two-factor set up.
 
 Click it and confirm with **Remove 2FA** to clear the account's authenticator key, for example after a lost phone.
@@ -216,7 +217,7 @@ Click **Delete** to confirm.
 
 Deleting an account also:
 
-- Moves every item and assembly assigned to it to the **Warehouse location for new items** set in [System settings](../system-settings/index.md#general).
+- Moves every item and assembly assigned to it to the **Warehouse location for new items** set in [System settings](../system-settings.md#general).
 - Takes it off maintenance records it maintained: where it was the only maintainer, the maintainer becomes **Other** with its email address as the text; where others were listed too, it is just removed from the list.
 - Removes its gallery pictures and files.
 

@@ -132,7 +132,7 @@ Each supplier is a block numbered **#1**, **#2** and so on.
 | **Lead time (days)** | How many days an order from this supplier takes to arrive. A whole number, 0 or more; empty counts as 0. |
 | **Supplier code** | The supplier's own code for this item, up to 100 characters. |
 | **Min. qty** | The smallest order quantity a price applies from. The first tier is always at 1 and can't be changed or removed. Each further tier needs a different quantity above 1. Whole numbers, unless the lot's unit takes decimals. |
-| **Unit price** | The price of one unit at that tier, in the currency shown in the column heading. Optional. Rounded to the **Price decimals** set in [System settings](../../system-settings/index.md). |
+| **Unit price** | The price of one unit at that tier, in the currency shown in the column heading. Optional. Rounded to the **Price decimals** set in [System settings](../../system-settings.md). |
 
 To edit the tab:
 

@@ -185,7 +185,7 @@ Changing lines needs **Create/Edit** on Invoices, and so does creating the items
 
 [![The Create dialog with its Warehouse location](../assets/screenshots/invoice-create-confirm.png)](../assets/screenshots/invoice-create-confirm.png)
 
-The **Warehouse location** lists your warehouse locations and starts at the **Warehouse location for new items** from [System settings](../system-settings/index.md).
+The **Warehouse location** lists your warehouse locations and starts at the **Warehouse location for new items** from [System settings](../system-settings.md).
 The line appears under **Items on this invoice** as **Pending**: nothing is in stock yet.
 When the goods arrive, click [Create pending items](#create).
 
@@ -285,7 +285,7 @@ These buttons above the lines table add lines that are not stock:
   An invoice has one shipping line at most, so the button is greyed out once it has one.
 - :app-lucide-plus: **Add VAT**: an invoice has one VAT line at most, so this button too is greyed out once it has one.
   Either type the **VAT amount**, or tick **Calculate from price** and give a **VAT rate (%)**.
-  The rate starts at the **Default VAT rate (%)** from [System settings](../system-settings/index.md).
+  The rate starts at the **Default VAT rate (%)** from [System settings](../system-settings.md).
 
 A calculated VAT line is the rate applied to all other lines, shipping and non-stock included.
 It is recalculated whenever a line is added, changed or removed, and its price can't be typed.

@@ -91,7 +91,7 @@ Below the states, a row of tabs names the table's date columns; on **Individual 
 Untick **From** or **To** to drop that end.
 You can set a range on several tabs at once; a row must fall in all of them.
 A tab's label is highlighted while it has a range.
-Dates are typed in the date format set in [System settings](../system-settings/index.md#general).
+Dates are typed in the date format set in [System settings](../system-settings.md#general).
 
 ### Custom fields { #filter-custom }
 

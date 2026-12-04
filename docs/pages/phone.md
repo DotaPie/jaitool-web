@@ -34,7 +34,7 @@ Its QR code signs the phone in the same way and opens straight on that assembly'
 
 The phone reaches the app at its public address, set when JAI Tool was installed, so the phone must be able to reach that address, for example by being on the same network.
 
-How long a phone signed in this way stays signed in is set by **Limit QR sign-in session** in [System settings](system-settings/index.md#security).
+How long a phone signed in this way stays signed in is set by **Limit QR sign-in session** in [System settings](system-settings.md#security).
 
 You can also sign in on the phone itself with your email and password, like on a computer; see [Signing in](login.md).
 **Logout** at the top of the phone home signs the phone out.
@@ -128,7 +128,7 @@ A scan is refused with a toast saying why, for example:
 | **Already complete** | The assembly already has all it needs of this blueprint. |
 | **Already in this assembly** / **In another assembly** | The item is already in an assembly. |
 | **Not at a warehouse location** | Only items in a warehouse location can go into an assembly. |
-| **Marked faulty**, **Reserved**, **Retired** | Such items can't go into assemblies unless allowed in [System settings](system-settings/index.md#assemblies). |
+| **Marked faulty**, **Reserved**, **Retired** | Such items can't go into assemblies unless allowed in [System settings](system-settings.md#assemblies). |
 | **Nothing on hand** | A lot with nothing left on hand. |
 | **Only *n* *unit* needed** | The amount typed for a lot is more than still needed. |
 
@@ -159,7 +159,7 @@ Below the scanner:
 
 - **Add shipping** adds a shipping line: type the **Shipping price** and tap **Add**.
   Greyed out once the invoice has shipping.
-- **Add VAT** adds a VAT line: either type the **VAT amount**, or switch on **Calculate from price** and give the **VAT rate (%)**, prefilled with the default rate from [System settings](system-settings/index.md#general).
+- **Add VAT** adds a VAT line: either type the **VAT amount**, or switch on **Calculate from price** and give the **VAT rate (%)**, prefilled with the default rate from [System settings](system-settings.md#general).
   Greyed out once the invoice has VAT.
 - **Total** shows the invoice's total.
 - **Items** lists the invoice's lines with their amount.
@@ -173,4 +173,4 @@ Without **Create/Edit** on **Invoices**, the screen shows the invoice and its li
 
 - Serve JAI Tool over https, or the phone can't scan.
 - Add the phone app to the home screen, so it is one tap away.
-- On a shared phone, tap **Logout** when done, or have an admin switch on **Limit QR sign-in session** in [System settings](system-settings/index.md#security).
+- On a shared phone, tap **Logout** when done, or have an admin switch on **Limit QR sign-in session** in [System settings](system-settings.md#security).

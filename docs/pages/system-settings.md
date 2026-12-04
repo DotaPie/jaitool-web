@@ -1,5 +1,6 @@
 ---
 icon: app/lucide/settings
+status: admin
 ---
 
 # System settings
@@ -10,9 +11,9 @@ Open it from **System settings** in the sidebar.
 !!! note "Admin only"
     Only admins see **System settings** in the sidebar.
 
-[![System settings, General tab](../assets/screenshots/system-settings.png)](../assets/screenshots/system-settings.png)
+[![System settings, General tab](assets/screenshots/system-settings.png)](assets/screenshots/system-settings.png)
 
-The first-run [setup wizard](../setup.md) asks for most of these; this page is where you change them later.
+The first-run [setup wizard](setup.md) asks for most of these; this page is where you change them later.
 
 ## Saving { #saving }
 
@@ -54,7 +55,7 @@ The jobs are run by a scheduler inside the app that checks every minute; if it s
 | **Price decimals** | 1, 1.1, 1.12 (default), 1.123 or 1.1234: how many decimals prices have. Prices are rounded half up to it. |
 | **Currency symbol*** | Shown with every price. Up to 8 characters. Default €. |
 | **Default VAT rate (%)** | From 0 to 100. Default 23. Filled in when you add a VAT line to an invoice. |
-| **Warehouse location for new items** | Required, warehouse locations only. New items start there unless you pick another location, and it is listed first in location pickers. Items also go there when their place is gone, such as when the [user](../inventory/users.md#delete) they were assigned to is deleted. It can't be deleted while it is chosen here. |
+| **Warehouse location for new items** | Required, warehouse locations only. New items start there unless you pick another location, and it is listed first in location pickers. Items also go there when their place is gone, such as when the [user](inventory/users.md#delete) they were assigned to is deleted. It can't be deleted while it is chosen here. |
 | **Enable location maps** | On by default. Shows a map on each location's **Stock & Map** tab; off, the tab is called **Stock** and shows no map. |
 | **Enable update check** | On by default. Asks GitHub for the newest JAI Tool release, so the Overview can show **Update available**. Off, nothing is fetched. |
 
@@ -62,7 +63,7 @@ The jobs are run by a scheduler inside the app that checks every minute; if it s
 
 | Field | What it does |
 |---|---|
-| **Limit QR sign-in session** | Off by default. Off, a phone signed in with [Open on phone](../phone.md#open-on-phone) stays signed in as with **Remember me**. On, it is signed out after a fixed time. |
+| **Limit QR sign-in session** | Off by default. Off, a phone signed in with [Open on phone](phone.md#open-on-phone) stays signed in as with **Remember me**. On, it is signed out after a fixed time. |
 | **Sign out after*** | With the limit on: from 1 to 365 **hours** or **days**. Default 24 hours. The time runs from the QR sign-in; using the phone does not extend it. |
 | **Two-factor authentication** | **Off** (default), **Optional** or **Required**. See below. |
 
@@ -70,15 +71,15 @@ Two-factor authentication asks for a six-digit code from an authenticator app af
 
 - **Off**: nobody is asked for a code.
   Authenticators people already set up are kept, and count again if you switch back to **Optional**.
-- **Optional**: each person can add it, or remove it, under **Security** in their [User settings](../profile.md#two-factor).
+- **Optional**: each person can add it, or remove it, under **Security** in their [User settings](profile.md#two-factor).
   Those who added it are asked for a code at every sign-in.
 - **Required**: everyone is asked for a code.
   Anyone who has not set it up does so at their next sign-in, by scanning the QR code shown there with an authenticator app.
   Nobody can remove their own.
 
-Each code works once, and wrong codes count toward the sign-in [lockout](../inventory/users.md#unlock) like wrong passwords.
-An admin can remove a person's authenticator on the [Actions](../inventory/users.md#two-factor-remove) tab of their account.
-Signing a phone in with [Open on phone](../phone.md#open-on-phone) asks for no code: the QR code comes from a session that is already signed in.
+Each code works once, and wrong codes count toward the sign-in [lockout](inventory/users.md#unlock) like wrong passwords.
+An admin can remove a person's authenticator on the [Actions](inventory/users.md#two-factor-remove) tab of their account.
+Signing a phone in with [Open on phone](phone.md#open-on-phone) asks for no code: the QR code comes from a session that is already signed in.
 
 ## Backups { #backups }
 
@@ -92,7 +93,7 @@ When you switch automatic backups on and no backup exists yet, the first one is 
 After each automatic backup, the oldest automatic backups beyond **Max automatic backups** are deleted.
 Only automatic backups count: manual, uploaded, restore point and before-migration backups are never deleted this way.
 
-The backups themselves are on the [Backup & Restore](backups.md) page.
+The backups themselves are on the [Backup & Restore](system-settings/backups.md) page.
 
 ## Automatic cleanup { #cleanup }
 
@@ -102,7 +103,7 @@ The backups themselves are on the [Backup & Restore](backups.md) page.
 | **Schedule*** | When cleanup runs. Default every day at 03:00. See [Schedules](#schedule). |
 | **Delete after*** | From 1 to 365 **days**, **weeks** or **months**. Default 30 days. |
 
-Each run removes for good every record that was deleted longer ago than **Delete after**, together with its gallery pictures and files; until then it can be brought back in [Restore deleted](../inventory/trash.md).
+Each run removes for good every record that was deleted longer ago than **Delete after**, together with its gallery pictures and files; until then it can be brought back in [Restore deleted](inventory/trash.md).
 A deleted record that a live record still points to is kept until nothing does.
 The run also deletes uploaded pictures and files that no record uses any more.
 Cleanup never runs while a backup or restore is running; it waits for it to finish.
@@ -114,7 +115,7 @@ With cleanup off, deleted records stay in Restore deleted until someone restores
 JAI Tool sends email through your own mail server (SMTP).
 It sends three kinds:
 
-- The set password link for a [new account](../inventory/users.md#password).
+- The set password link for a [new account](inventory/users.md#password).
 - The **Forgot password** link from the sign-in page, which appears only while email is on.
 - The summary email: each subscriber's Overview **Attention** cards, on a schedule.
 
@@ -139,7 +140,7 @@ Pick one subscriber in **Send to**, or switch on **Everyone with summary on**.
 The next scheduled summary still goes out.
 **Summary** is greyed out while nobody has the summary switched on.
 
-The summary goes only to active accounts that switched on **Enable email summary** in their [User settings](../profile.md#email-summary).
+The summary goes only to active accounts that switched on **Enable email summary** in their [User settings](profile.md#email-summary).
 Each person gets the Attention cards they would see on the Overview, minus the events they muted, in their own language.
 Someone with nothing to report gets no email.
 
@@ -147,7 +148,7 @@ Someone with nothing to report gets no email.
 
 This tab sets where each Overview event appears, with one level per event:
 
-[![Attention & Ongoing tab](../assets/screenshots/system-settings-alerts.png)](../assets/screenshots/system-settings-alerts.png)
+[![Attention & Ongoing tab](assets/screenshots/system-settings-alerts.png)](assets/screenshots/system-settings-alerts.png)
 
 | Level | Where the event appears |
 |---|---|
@@ -157,7 +158,7 @@ This tab sets where each Overview event appears, with one level per event:
 | **High priority** | On the **Attention** tab, and in the summary email. |
 
 Each person only sees the events of the areas they can view; the **System** events go to admins only.
-What each event means is described in [Overview](../overview.md).
+What each event means is described in [Overview](overview.md).
 
 | Group | Events and their default level |
 |---|---|
@@ -187,10 +188,10 @@ The **System** events warn about the app itself:
 | **Allow reserved items in assemblies** | Off by default. On, reserved items can be added to an assembly. |
 | **Allow retired items in assemblies** | Off by default. On, retired items can be added to an assembly. |
 
-These decide which items an assembly's **Add items** tab and the [phone app](../phone.md#assign) offer and accept.
+These decide which items an assembly's **Add items** tab and the [phone app](phone.md#assign) offer and accept.
 With a switch off, scanning such an item is refused with "Marked faulty", "Reserved" or "Retired".
 Items already in an assembly stay there.
-See [Assemblies](../inventory/assemblies.md#items).
+See [Assemblies](inventory/assemblies.md#items).
 
 ## Tips { #tips }
 

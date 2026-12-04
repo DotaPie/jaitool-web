@@ -17,7 +17,7 @@ Nothing is saved until you click **Finish** on the last step: until then your an
 !!! note "It runs only once"
     The wizard is open only while no account exists.
     Once **Finish** has created the first admin, every wizard page answers "not found".
-    Change these settings later in [System settings](system-settings/index.md).
+    Change these settings later in [System settings](system-settings.md).
 
 ## Setup token verification { #token }
 

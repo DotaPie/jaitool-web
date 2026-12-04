@@ -76,7 +76,7 @@ Cells:
 | Yes or no | `true` or `false`, in any case. A blank cell means false, unless the Note says otherwise. |
 | Number | Digits, with a dot or a comma as decimal mark: `12.5` or `12,5`. Spaces are ignored, so `1 234,50` works; `1,234.50` does not. |
 | Whole number | Digits only. |
-| Date | The date format set in [System settings](../system-settings/index.md#general), shown in the Note, such as `YYYY-MM-DD`. Leading zeros and spaces may be left out, so `6. 10. 2026` reads in the `DD.MM.YYYY` format. Month names are the English three-letter ones. |
+| Date | The date format set in [System settings](../system-settings.md#general), shown in the Note, such as `YYYY-MM-DD`. Leading zeros and spaces may be left out, so `6. 10. 2026` reads in the `DD.MM.YYYY` format. Month names are the English three-letter ones. |
 | A choice | One of the values the Note lists, written exactly as shown, such as `unpaid` or `paid`. |
 | Several values | Separated by a vertical bar; see below. |
 | Another record | Its name; see [Referring to other records](#references). |

@@ -55,7 +55,7 @@ Its facts are not links.
 | Fact | What it shows |
 | --- | --- |
 | **Version** | The JAI Tool version this server runs. |
-| **Latest release** | The newest JAI Tool release, linked to its release page, with an **Update available** or **Up to date** tag. It reads **Checking...** while the server asks GitHub, and **Unreachable** when GitHub cannot be reached. Only shown while **Enable update check** is on in [System settings](system-settings/index.md#general). |
+| **Latest release** | The newest JAI Tool release, linked to its release page, with an **Update available** or **Up to date** tag. It reads **Checking...** while the server asks GitHub, and **Unreachable** when GitHub cannot be reached. Only shown while **Enable update check** is on in [System settings](system-settings.md#general). |
 | **Last backup** | When the newest backup was taken, or **None yet**. |
 | **Next backup** | When the next automatic backup is due, or **Disabled** when automatic backups are off. |
 | **Backups kept** | How many backups are listed on [Backup & Restore](system-settings/backups.md). |
@@ -83,7 +83,7 @@ High priority cards have a red edge and come first.
 Low priority cards have an amber edge.
 Within each priority, cards follow the order of the table below.
 
-Which events land here, and at what priority, is set in [System settings > Attention & Ongoing](system-settings/index.md#attention-ongoing).
+Which events land here, and at what priority, is set in [System settings > Attention & Ongoing](system-settings.md#attention-ongoing).
 
 ## Ongoing { #ongoing }
 
@@ -96,7 +96,7 @@ When there is nothing, it reads **Nothing is going on**.
 ## Events and levels { #levels }
 
 Every card on Attention and Ongoing is an event.
-An admin sets each event's level in [System settings > Attention & Ongoing](system-settings/index.md#attention-ongoing):
+An admin sets each event's level in [System settings > Attention & Ongoing](system-settings.md#attention-ongoing):
 
 | Level | Where the card goes |
 | --- | --- |
@@ -177,7 +177,7 @@ When an admin has set up email, each user can turn on **Enable email summary** i
 The email holds the cards of your Attention tab, under the same permissions, without the events you unticked, and links back to the Overview.
 Its subject is **JAI Tool: Attention (N)**.
 When none of your events has a row, no email is sent.
-How often it goes out is set on the [Email](system-settings/index.md#email) tab of System settings.
+How often it goes out is set on the [Email](system-settings.md#email) tab of System settings.
 
 ## History { #history }
 

@@ -42,7 +42,7 @@ If you forgot your password, see [Signing in](login.md).
 
 ### Two-factor authentication { #two-factor }
 
-This row appears when an admin set two-factor authentication to **Optional** or **Required** in [System settings](system-settings/index.md#security).
+This row appears when an admin set two-factor authentication to **Optional** or **Required** in [System settings](system-settings.md#security).
 With it, signing in asks for a six-digit code from an authenticator app on your phone after the password.
 
 To add it:
@@ -87,7 +87,7 @@ How lists work is explained in [Tables](basics/tables.md).
 
 ## Email summary { #email-summary }
 
-This tab appears only while email is on in [System settings](system-settings/index.md#email).
+This tab appears only while email is on in [System settings](system-settings.md#email).
 
 Switch on **Enable email summary** to get the Overview's **Attention** cards by email, on the schedule an admin set.
 Each email lists the cards you would see on your **Attention** tab, with links back into the app.
@@ -95,4 +95,4 @@ If there is nothing to report, no email is sent.
 
 Below the switch, every Attention event you can see is listed by group, with its colour and how many rows it has right now.
 Untick an event to leave it out of your emails; it stays on your Overview.
-Which events count as Attention is set by an admin in [Attention & Ongoing](system-settings/index.md#attention-ongoing).
+Which events count as Attention is set by an admin in [Attention & Ongoing](system-settings.md#attention-ongoing).

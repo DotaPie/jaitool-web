@@ -93,7 +93,7 @@ A lockout ends when:
 
 ## Forgot password { #forgot-password }
 
-The sign-in page shows **Forgot password?** only when email is enabled in [System settings](system-settings/index.md).
+The sign-in page shows **Forgot password?** only when email is enabled in [System settings](system-settings.md).
 Without email, ask an admin for a link instead; see [Set a password from a link](#set-password).
 
 1. On the sign-in page, click **Forgot password?**.

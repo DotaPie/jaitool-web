@@ -82,7 +82,7 @@ Only items at a warehouse location can count as **In stock** on their blueprint.
 
 When an individual item is added to an assembly, it leaves its location and remembers it as the place to return to.
 While it is in the assembly, its **Assigned to** and **Customer** are the assembly's, shown with :app-lucide-link: and the assembly's name, and you can't change them on the item.
-When it is removed from the assembly, it goes back to the warehouse location it came from, or to the **Warehouse location for new items** set in [System settings](../../system-settings/index.md) if that location is deleted or no longer a warehouse.
+When it is removed from the assembly, it goes back to the warehouse location it came from, or to the **Warehouse location for new items** set in [System settings](../../system-settings.md) if that location is deleted or no longer a warehouse.
 Its customer is cleared at the same time.
 
 A lot sits at one warehouse location.
@@ -110,7 +110,7 @@ The app attaches no other meaning to the three switches; use them as your team a
 What they do:
 
 - A faulty, reserved or retired item doesn't count as **In stock** on its blueprint, on the [Order list](../order-list.md), or in an assembly blueprint's **Available to build**.
-- It can't be added to an assembly, unless an admin allows it on the **Assemblies** tab of [System settings](../../system-settings/index.md).
+- It can't be added to an assembly, unless an admin allows it on the **Assemblies** tab of [System settings](../../system-settings.md).
 - The [Overview](../../overview.md) page can list faulty, reserved, retired and overdue items.
 
 A due date belongs to a loan, so only an item with a user or at a non-warehouse location can have one.

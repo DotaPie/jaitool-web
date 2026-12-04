@@ -119,7 +119,7 @@ One new assembly opens on its **Overview**; several take you back to the list.
 | **Thumbnail** | The picture shown in lists and on the **Overview**. A new assembly takes the blueprint's picture; empty the picker to have none. |
 | **Customer** | Optional. Picked from [Customers](customers.md). Items inside the assembly show this customer. |
 | **Manufacturer** | Optional. Picked from the [Partners](partners.md) whose role is **Manufacturer** or **Supplier & Manufacturer**. |
-| **Assigned to** * | **Location** or **User**. A new assembly starts at the **Warehouse location for new items** set in [System settings](../system-settings/index.md). The user list holds active accounts. Items inside the assembly follow it. |
+| **Assigned to** * | **Location** or **User**. A new assembly starts at the **Warehouse location for new items** set in [System settings](../system-settings.md). The user list holds active accounts. Items inside the assembly follow it. |
 | **Due date** | Shown only when **Assigned to** is a user or a location that isn't a warehouse location. Makes the assembly [Overdue](#overdue) once it has passed. |
 | **Note** | Free text. The list's search reads it. |
 | Custom fields | One field per custom field defined on the blueprint's [Custom fields](assembly-blueprints.md#custom-fields) tab, below **Note**. |
@@ -280,7 +280,7 @@ The assembly's status doesn't change.
 ### Faulty, reserved and retired items { #allow }
 
 By default faulty, reserved and retired items can't go into an assembly.
-An admin can allow each kind in [System settings](../system-settings/index.md), tab **Assemblies**: **Allow faulty items in assemblies**, **Allow reserved items in assemblies** and **Allow retired items in assemblies**.
+An admin can allow each kind in [System settings](../system-settings.md), tab **Assemblies**: **Allow faulty items in assemblies**, **Allow reserved items in assemblies** and **Allow retired items in assemblies**.
 
 When a kind is allowed, its items count in **Available**, appear under **Available**, and can be added by hand, with **Auto add from stock**, on the phone and by import.
 **Auto add from stock** still takes unmarked items first.

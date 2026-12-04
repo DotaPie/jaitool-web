@@ -143,7 +143,7 @@ After you change one, run `docker compose up -d` again: it recreates the contain
 
 !!! warning "Changing `SECRET_KEY`"
     Change `SECRET_KEY` only if it leaked.
-    Afterwards, enter the SMTP password again in [System settings](../system-settings/index.md).
+    Afterwards, enter the SMTP password again in [System settings](../system-settings.md).
     Every user's two-factor setup is gone too: with two-factor authentication **Required**, everyone sets it up again at their next sign-in.
 
 ### Storage { #env-storage }
@@ -204,7 +204,7 @@ The app also reads these; add them to `.env` only if you need them.
 !!! note "Connections to the internet"
     The update check asks GitHub for the latest release, and the location map asks Nominatim to look up addresses.
     Browsers load map tiles from OpenStreetMap.
-    To keep JAI Tool off the internet, turn off **Enable update check** and **Enable location maps** in [System settings](../system-settings/index.md), or set `MAP_GEOCODING=false` and `MAP_TILES=false`.
+    To keep JAI Tool off the internet, turn off **Enable update check** and **Enable location maps** in [System settings](../system-settings.md), or set `MAP_GEOCODING=false` and `MAP_TILES=false`.
 
 ## HTTPS { #https }
 
