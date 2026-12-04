@@ -62,6 +62,7 @@ main {
 }
 
 .links a {
+  position: relative;
   aspect-ratio: 1;
   display: flex;
   flex-direction: column;
@@ -102,6 +103,58 @@ main {
   outline-offset: 3px;
 }
 
+.status {
+  position: absolute;
+  right: 0;
+  bottom: 0.8rem;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  font-size: 0.75rem;
+  font-weight: 400;
+  color: var(--muted);
+}
+
+.status[hidden] {
+  display: none;
+}
+
+.status .dot {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: var(--muted);
+  opacity: 0.6;
+}
+
+.status[data-state="up"] .dot {
+  --dot: #3ecf6e;
+}
+
+.status[data-state="down"] .dot {
+  --dot: #f05a5a;
+}
+
+.status[data-state="up"] .dot,
+.status[data-state="down"] .dot {
+  background: var(--dot);
+  opacity: 1;
+  box-shadow: 0 0 0.4rem 0.05rem var(--dot);
+  animation: glow 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 0.2rem 0 color-mix(in srgb, var(--dot) 60%, transparent);
+  }
+
+  to {
+    box-shadow: 0 0 0.55rem 0.1rem var(--dot);
+  }
+}
+
 footer {
   padding: 1.5rem;
   font-size: 0.8125rem;
@@ -132,5 +185,9 @@ footer a:hover {
   .links a:hover,
   .links a:focus-visible {
     transform: none;
+  }
+
+  .status .dot {
+    animation: none;
   }
 }
