@@ -58,7 +58,7 @@ nav = [
   ] },
 ]
 
-# A page's "status: admin" puts a lock beside it in the menu (drawn in assets/theme.css), with this as its tooltip.
+# A page's "status: admin" puts a small blue A after its name in the menu (drawn in assets/theme.css), with this as its tooltip.
 [project.extra.status]
 admin = "Admin only"
 

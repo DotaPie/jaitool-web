@@ -57,4 +57,4 @@ Its logins are on [jaitool.com/demo](https://jaitool.com/demo/).
 These docs describe the latest release.
 They use the app's own words and icons, so what you read is what you see on screen.
 Some screens are for admins only, such as User management and System settings.
-They have a red :app-lucide-lock: beside them in the menu, and their pages start with an **Admin only** note.
+They have a small blue <sup class="admin-mark">A</sup> after their name in the menu, and their pages start with an **Admin only** note.
